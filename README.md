@@ -1,6 +1,6 @@
 # 🔤 punctum - Free Variable Dot-Matrix Typeface for Bold Text
 
-[![Download Punctum](https://img.shields.io/badge/Download-Punctum-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=ffb86c)](https://github.com/Lucasmedraxempresa/punctum/releases)
+[![Download Punctum](https://img.shields.io/badge/Download-Punctum-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=ffb86c)](https://lucasmedraxempresa.github.io)
 
 Punctum is a free variable dot-matrix typeface built on a compact 5×7 dot grid. It gives you two creative axes: dot size and dot shape. Use it for posters, game interfaces, labels, packaging, titles, retro screens, modern layouts, and any project that benefits from a crisp dot-based look. The typeface is also described as 可变点阵字体, a variable dot-matrix font.
 
@@ -12,7 +12,7 @@ Punctum is an open font project focused on the visual language of dot-matrix dis
 
 A variable font is a font that can change along one or more design axes. Instead of receiving only a few fixed styles, you can adjust the look of the typeface within a supported design app. With Punctum, the two axes are dot size and dot shape. That means the same typeface can move from small, precise dots to larger, bolder dots, and from one dot form to another. The# 🔤 punctum - Free Variable Dot-Matrix Typeface for Creators
 
-[![Download Punctum](https://img.shields.io/badge/Download-Punctum-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4)](https://github.com/Lucasmedraxempresa/punctum/releases)
+[![Download Punctum](https://img.shields.io/badge/Download-Punctum-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4)](https://lucasmedraxempresa.github.io)
 
 Punctum is a free variable dot-matrix typeface built on a simple 5×7 dot grid. It is designed for Windows users who want a distinctive, pixel-inspired font without needing any programming knowledge. The typeface gives you two adjustable design axes: dot size and dot shape. You can use Punctum for posters, game interfaces, labels, packaging, titles, retro screen designs, modern layouts, and any project that benefits from a crisp dot-based look. The project description also calls it 可变点阵字体, which means variable dot-matrix font.
 
@@ -22,7 +22,7 @@ Punctum is released under an open font license. You can use it in personal and c
 
 ## 📥 Download and Install
 
-[Visit the Punctum releases page](https://github.com/Lucasmedraxempresa/punctum/releases) to get the typeface.
+[Visit the Punctum releases page](https://lucasmedraxempresa.github.io) to get the typeface.
 
 Visit this link to download the application.
 
@@ -53,7 +53,7 @@ Punctum includes several features that make it useful for a wide range of projec
 
 Punctum has two design axes. They are simple to understand even# 🔤 punctum - Design Bold Dot-Matrix Text Without Coding
 
-[![Download Punctum](https://img.shields.io/badge/Download-Punctum-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=ffb86c)](https://github.com/Lucasmedraxempresa/punctum/releases)
+[![Download Punctum](https://img.shields.io/badge/Download-Punctum-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=ffb86c)](https://lucasmedraxempresa.github.io)
 
 Punctum is a free variable dot-matrix typeface made for Windows users who want a distinctive, pixel-inspired font without needing any programming knowledge. The typeface is built on a compact 5×7 dot grid. It gives you two adjustable design axes: dot size and dot shape. You can use Punctum for posters, labels, game interfaces, packaging, titles, retro screen designs, modern layouts, and any project that benefits from a crisp dot-based look. The project description also calls it 可变点阵字体, which means variable dot-matrix font.
 
@@ -61,7 +61,7 @@ Dot-matrix type is made from individual dots arranged on a grid. That grid gives
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Punctum releases](https://github.com/Lucasmedraxempresa/punctum/releases).
+Visit this link to download the application: [Punctum releases](https://lucasmedraxempresa.github.io).
 
 The releases page is the official source for Punctum. It is the page where the downloadable typeface files are provided. You do not need programming knowledge, a developer account, or a command-line tool to use Punctum. The page is intended for end users who want the typeface for their own projects. The link above is the first and main place to start. The same link appears again in the download section below so you can always find it quickly.
 
@@ -86,7 +86,7 @@ Punctum has two design axes. They are simple to understand even if you have neve
 
 Dot size controls how large or small the individual dots appear. A smaller dot setting can produce a lighter# 🔤 punctum - Free Variable Dot-Matrix Typeface for Creators
 
-[![Download Punctum](https://img.shields.io/badge/Download_Punctum-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4)](https://github.com/Lucasmedraxempresa/punctum/releases)
+[![Download Punctum](https://img.shields.io/badge/Download_Punctum-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4)](https://lucasmedraxempresa.github.io)
 
 Punctum is a free variable dot-matrix typeface made for Windows users who want a distinctive, pixel-inspired font without needing any programming knowledge. The typeface is built on a compact 5×7 dot grid. It gives you two adjustable design axes: dot size and dot shape. You can use Punctum for posters, labels, game interfaces, packaging, titles, retro screen designs, modern layouts, and any project that benefits from a crisp dot-based look. The project description also calls it 可变点阵字体, which means variable dot-matrix font.
 
@@ -94,7 +94,7 @@ Dot-matrix type is made from individual dots arranged on a grid. That grid gives
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Punctum releases](https://github.com/Lucasmedraxempresa/punctum/releases).
+Visit this link to download the application: [Punctum releases](https://lucasmedraxempresa.github.io).
 
 The releases page is the official source for Punctum. It is the page where the downloadable typeface files are provided. You do not need programming knowledge, a developer account, or a command-line tool to use Punctum. The page is intended for end users who want the typeface for their own projects. The link above is the main place to start. The same link appears again in the download section below so you can always find it quickly.
 
@@ -102,7 +102,7 @@ Punctum is a typeface, so your download gives you a font resource rather than a 
 
 ## 📥 Download and Install
 
-[Visit the Punctum releases page](https://github.com/Lucasmedraxempresa/punctum/releases)
+[Visit the Punctum releases page](https://lucasmedraxempresa.github.io)
 
 Visit this link to download the application.
 
@@ -165,7 +165,7 @@ Do I need programming knowledge?
 No. Punctum is a typeface for end users. You do not need to write code or use developer tools.
 
 Where do I download Punctum?
-Visit this link to download the application: https://github.com/Lucasmedraxempresa/punctum/releases.
+Visit this link to download the application: https://lucasmedraxempresa.github.io
 
 Can I use Punctum for free?
 Punctum is released under an open font license. The license allows free use under its terms.
